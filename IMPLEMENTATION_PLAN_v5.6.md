@@ -962,15 +962,15 @@ SOFT_TENNIS_RULES_RESEARCH.md §8-ын T1–T8-ийг **таамгаар хэр�
 
 **Дууссан гэж үзэх шалгуур**
 - [x] G0 болон Phase 0 G1 олгогдсон. E1/E3 Phase 0-ийн урьдчилсан нөхцөл биш; 6B/GV-ийн урьдчилсан нөхцөл хэвээр.
-- [ ] S1–S6-ийн бүх шаардлага баталгаажсан; одоогийн schema-д `User.isActive` байхгүй тул идэвхгүй хэрэглэгчийн шалгалт нээлттэй. Gitleaks workflow нэмэгдсэн ч GitHub Actions дээр ажиллуулж баталгаажуулаагүй.
+- [ ] S1–S6-ийн бүх шаардлага баталгаажаагүй: одоогийн unit/e2e тестүүд local болон GitHub CI-д ногоон ч schema-д `User.isActive` байхгүй тул идэвхгүй хэрэглэгчийн шалгалт нээлттэй. Gitleaks CI амжилттай.
 - [x] Backend build, unit test (9 suite / 17 test), e2e (7 test) ногоон.
 - [x] `flutter analyze`, 3 widget test, web build ногоон.
-- [x] Android release APK амжилттай үүсэж, `aapt dump permissions`-оор `android.permission.INTERNET` баталгаажсан.
-- [ ] iOS-CI болон GitHub CI ажиллуулаагүй; root ажлын хавтас Git repository биш тул GitHub workflow-г эндээс trigger хийж баталгаажуулах боломжгүй.
+- [x] Android release APK local build амжилттай; GitHub CI Android build-д `android.permission.INTERNET` шалгалт мөн ногоон.
+- [x] GitHub Actions CI run #2 бүх job-оор ногоон: Gitleaks, backend build/unit/e2e, Flutter analyze/test/web/Android, iOS no-codesign build.
 - [x] Prisma schema validate болон `prisma generate` амжилттай; backend build мөн шинэ client-тэй амжилттай.
 - [x] Phase 0-д schema, migration, seed өөрчлөөгүй/ажиллуулаагүй.
 
-**Явцын тэмдэглэл:** Phase 0-ийн backend аюулгүй байдал, Flutter/platform тохиргоо, font test болон CI workflow-ийн өөрчлөлт хийгдсэн. Android release APK, Prisma generate, backend build амжилттай; backend `/health` HTTP 200 хариулсан. iOS болон GitHub CI-г root ажлын хавтас Git repository/remote-гүй тул баталгаажуулаагүй; эдгээр гадаад шалгалт хүртэл Phase 0 хаагдахгүй. Flutter preview-д DTD hot restart `Bad state: No element` гэж бүтэлгүйтсэн; runtime error query-д алдаа илрээгүй.
+**Явцын тэмдэглэл:** Phase 0-ийн backend аюулгүй байдал, Flutter/platform тохиргоо, font test болон CI workflow-ийн өөрчлөлт хийгдсэн. Android release APK, Prisma generate, backend build амжилттай; backend `/health` HTTP 200 хариулсан. GitHub Actions [run #2](https://github.com/tukatulga666-ui/soft_tennis_app/actions/runs/42942306275) бүх job-оор ногоон. Phase 0 хаагдахад `User.isActive` талбаргүйгээс идэвхгүй хэрэглэгчийн шалгалт шийдэгдээгүй хэвээр. Flutter preview-д DTD hot restart `Bad state: No element` гэж бүтэлгүйтсэн; runtime error query-д алдаа илрээгүй.
 
 ---
 
