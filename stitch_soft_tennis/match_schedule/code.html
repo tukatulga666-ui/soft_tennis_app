@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+
+<html lang="mn"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-on-surface":"#eef1f5","primary":"#002552","outline":"#747781","inverse-surface":"#2d3134","surface":"#f7fafe","primary-fixed":"#d7e3ff","outline-variant":"#c3c6d1","on-secondary-container":"#fefcff","on-background":"#181c1f","primary-fixed-dim":"#aac7ff","on-surface":"#181c1f","tertiary-container":"#004531","surface-bright":"#f7fafe","on-primary-container":"#85a7e5","secondary":"#0058be","on-error-container":"#93000a","surface-tint":"#3c5e97","background":"#f7fafe","surface-dim":"#d7dade","surface-variant":"#e0e3e7","on-primary-fixed-variant":"#21467e","surface-container":"#ebeef2","on-tertiary-fixed":"#002116","tertiary":"#002d1f","secondary-fixed":"#d8e2ff","surface-container-high":"#e5e8ec","on-secondary-fixed-variant":"#004395","surface-container-low":"#f1f4f8","on-tertiary-container":"#00bd8c","surface-container-highest":"#e0e3e7","error-container":"#ffdad6","on-primary-fixed":"#001b3e","on-tertiary-fixed-variant":"#00513a","on-surface-variant":"#434750","inverse-primary":"#aac7ff","primary-container":"#123b72","on-secondary":"#ffffff","on-tertiary":"#ffffff","on-error":"#ffffff","tertiary-fixed":"#67fcc6","on-secondary-fixed":"#001a42","secondary-fixed-dim":"#aec6ff","error":"#ba1a1a","tertiary-fixed-dim":"#44dfab","on-primary":"#ffffff","surface-container-lowest":"#ffffff","secondary-container":"#1970e8"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","space-md":"1rem","space-sm":"0.5rem","space-xl":"2.5rem","space-lg":"1.5rem","space-xs":"0.25rem","margin":"2rem","margin-mobile":"1rem","gutter-mobile":"0.75rem"},"fontFamily":{"headline-sm":["Space Grotesk"],"title-scoreboard":["Space Grotesk"],"title-scoreboard-mobile":["Space Grotesk"],"body-sm":["Plus Jakarta Sans"],"headline-lg":["Space Grotesk"],"headline-md":["Space Grotesk"],"label-md":["Plus Jakarta Sans"],"label-score-point":["Space Grotesk"],"label-caps":["Space Grotesk"],"display-hero":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"],"display-hero-mobile":["Space Grotesk"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-sm":["18px",{"lineHeight":"26px","fontWeight":"600"}],"title-scoreboard":["48px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"700"}],"title-scoreboard-mobile":["32px",{"lineHeight":"36px","fontWeight":"700"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["13px",{"lineHeight":"18px","fontWeight":"600"}],"label-score-point":["20px",{"lineHeight":"24px","fontWeight":"700"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"700"}],"display-hero":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"700"}],"display-hero-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"500"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col flex-1 overflow-y-auto"><div class="h-16 px-space-lg flex items-center justify-between bg-surface-container-lowest"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">sports_tennis</span></div><div><span class="font-headline-sm text-headline-sm text-primary tracking-tight block leading-none">MN SOFT TENNIS</span><span class="font-label-caps text-label-caps text-outline uppercase tracking-wider block mt-0.5">Тэмцээний систем</span></div></div><button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">menu_open</span></button></div><div class="px-space-md py-space-sm"><div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between"><div class="flex items-center gap-space-sm overflow-hidden"><div class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim animate-pulse shrink-0"></div><div class="truncate"><p class="font-label-caps text-label-caps text-outline uppercase">Идэвхтэй лиг</p><p class="font-label-md text-label-md text-on-surface font-semibold truncate">УАШТ 2025 - Мастерс</p></div></div><span class="material-symbols-outlined text-outline text-[18px]">unfold_more</span></div></div><div class="px-space-md py-space-xs"><span class="px-space-sm font-label-caps text-label-caps text-outline uppercase tracking-wider block mb-1.5">Үндсэн цэс</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-sm"><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="dashboard" href="#">Хяналтын самбар</a><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="tournaments" href="#">Тэмцээнүүд</a><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="athletes" href="#">Тамирчид</a><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="groups-and-draws" href="#">Хэсэг ба Сугалаа</a><a aria-current="page" class="px-space-sm py-2 rounded-lg transition-colors bg-primary-container text-on-primary font-semibold shadow-sm" data-path="match-schedule" href="#">Хуваарь ба Талбай</a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="live-monitor" href="#"><span>Шууд тоглолтууд</span><span class="px-1.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label-caps text-label-caps uppercase">ШУУД</span></a></nav></div><div class="px-space-md py-space-xs mt-2"><span class="px-space-sm font-label-caps text-label-caps text-outline uppercase tracking-wider block mb-1.5">Удирдлага &amp; Тайлан</span><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-sm"><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="referees" href="#">Шүүгчид</a><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="protests-and-protocols" href="#">Гомдол ба Протокол</a><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="reports" href="#">Үр дүн &amp; Тайлан</a><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="user-management" href="#">Хэрэглэгчийн эрх</a><a class="px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-label-md text-label-md" data-path="settings" href="#">Тохиргоо</a></nav></div></div><div class="p-space-md bg-surface-container-low mx-space-md mb-space-md rounded-xl flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary-container text-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">person</span></div><div class="overflow-hidden"><p class="font-label-md text-label-md text-on-surface font-semibold truncate">М. Бат-Эрдэнэ</p><p class="font-body-sm text-body-sm text-outline truncate">Ерөнхий шүүгч</p></div></div><button class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[18px]">logout</span></button></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md flex-1 max-w-xl"><div class="relative w-full max-w-md"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span><input class="w-full h-10 pl-10 pr-space-md rounded-lg bg-surface-container-low text-on-surface placeholder:text-outline text-body-md font-body-md focus:outline-none focus:ring-2 focus:ring-secondary/30 transition-all" placeholder="Тамирчин, тэмцээн, талбай хайх..." type="text"/></div><div class="hidden lg:flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-[18px] text-secondary">trophy</span><span class="font-semibold text-on-surface">УАШТ 2025 - Мастерс</span><span class="material-symbols-outlined text-[16px] text-outline">keyboard_arrow_down</span></div></div><div class="flex items-center gap-space-md"><button class="h-10 px-space-md rounded-lg bg-primary-container text-on-primary hover:bg-secondary transition-colors font-label-md text-label-md flex items-center gap-space-xs shadow-sm"><span class="material-symbols-outlined text-[18px]">add</span><span>+ Тэмцээн үүсгэх</span></button><div class="h-6 w-px bg-surface-container-high hidden sm:block"></div><button class="relative w-10 h-10 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full pt-16 bg-surface min-h-screen px-space-lg py-space-lg"><div class="flex flex-col w-full gap-space-lg">
+<!-- Top Breadcrumb & Page Command Header -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-2 text-outline font-label-caps text-label-caps uppercase tracking-wider">
+<span>Удирдлага</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-secondary font-bold">Хуваарь ба Талбай</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+        Тоглолтын Хуваарь &amp; Талбайн Зохион Байгуулалт
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+        6 талбайн бодит цагийн хуваарь, цаг товлолт, зөрчил шалгах (Conflict detection), шүүгч болон тоглолтын форматын нэгдсэн хяналтын самбар.
+      </p>
+</div>
+<!-- Action Toolbar Buttons -->
+<div class="flex flex-wrap items-center gap-space-sm self-start lg:self-center">
+<button class="h-10 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md flex items-center gap-2 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+<span>Хуваарь Хэвлэх (PDF)</span>
+</button>
+<button class="h-10 px-space-md rounded-lg bg-surface-container-low hover:bg-surface-container text-secondary font-label-md text-label-md flex items-center gap-2 transition-all shadow-sm" id="conflictBtn">
+<span class="material-symbols-outlined text-[18px]">rule</span>
+<span>Зөрчил Шалгах</span>
+</button>
+<button class="h-10 px-space-md rounded-lg bg-secondary hover:bg-primary text-on-secondary font-label-md text-label-md flex items-center gap-2 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[18px]">auto_mode</span>
+<span>Хуваарийг Автоматжуулах</span>
+</button>
+<button class="h-10 px-space-md rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center gap-2 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>+ Шинэ Тоглолт Товлох</span>
+</button>
+</div>
+</div>
+<!-- Real-time Conflict Alert & Mini Telemetry Bar -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md">
+<!-- Main conflict status pill -->
+<div class="xl:col-span-6 flex items-center justify-between p-space-md rounded-xl bg-tertiary-container text-on-tertiary shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed-dim/20 flex items-center justify-center text-tertiary-fixed shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-white">Талбайн хуваарийн зөрчил илрээгүй</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps">0 CONFLICTS</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-container-highest mt-0.5">
+            Өнөөдөр 6 талбайд нийт 42 тоглолт хуваарилагдаж, шүүгчийн давхцал үүсээгүй байна.
+          </p>
+</div>
+</div>
+<button class="hidden sm:flex text-tertiary-fixed hover:text-white transition-colors items-center gap-1 font-label-md text-label-md">
+<span>Дэлгэрэнгүй</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<!-- Telemetry Cards -->
+<div class="xl:col-span-6 grid grid-cols-2 sm:grid-cols-5 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Нийт хуваарьт</span>
+<span class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-primary font-bold">42</span>
+<span class="font-body-sm text-body-sm text-outline">Тоглолт</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary font-bold uppercase">Шууд өрнөж буй</span>
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+</div>
+<span class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-secondary font-bold">4</span>
+<span class="font-body-sm text-body-sm text-secondary">Талбай дүүрэн</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Хүлээгдэж буй</span>
+<span class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-on-surface font-bold">26</span>
+<span class="font-body-sm text-body-sm text-outline">Хуваарь гарсан</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Дууссан</span>
+<span class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-on-surface-variant font-bold">12</span>
+<span class="font-body-sm text-body-sm text-outline">Протокол бэлэн</span>
+</div>
+<div class="col-span-2 sm:col-span-1 p-space-sm rounded-xl bg-primary-container text-on-primary shadow-sm flex flex-col justify-between">
+<span class="font-label-caps text-label-caps text-on-primary-container uppercase">Дундаж ачаалал</span>
+<div class="flex items-baseline gap-1">
+<span class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-on-secondary font-bold">88</span>
+<span class="font-headline-sm text-headline-sm text-on-primary-container">%</span>
+</div>
+<div class="w-full bg-white/20 h-1.5 rounded-full overflow-hidden">
+<div class="bg-tertiary-fixed h-full rounded-full w-[88%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Schedule Navigation & Advanced Filter Matrix -->
+<div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-space-md p-space-md bg-surface-container-lowest rounded-xl shadow-sm">
+<!-- Date picker bar -->
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center bg-surface-container-low rounded-lg p-1">
+<button class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-surface-container text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<div class="flex items-center gap-2 px-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">calendar_today</span>
+<span class="font-headline-sm text-headline-sm text-primary">2025.10.15 (Лхагва)</span>
+<span class="px-2 py-0.5 rounded bg-secondary/10 text-secondary font-label-caps text-label-caps">ӨНӨӨДӨР</span>
+</div>
+<button class="w-8 h-8 flex items-center justify-center rounded-md hover:bg-surface-container text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+<button class="h-10 px-3 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md flex items-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">event_repeat</span>
+<span>Маргаашийн хуваарь</span>
+</button>
+</div>
+<!-- Layout Switcher and Category Filters -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Layout Switcher -->
+<div class="flex items-center bg-surface-container-low p-1 rounded-lg">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-primary text-on-primary font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-[16px]">view_column</span>
+<span>Талбайн багана (Grid)</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-md text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[16px]">view_timeline</span>
+<span>Цагийн хуваарь (Timeline)</span>
+</button>
+</div>
+<!-- Filters -->
+<div class="flex items-center gap-2">
+<div class="relative">
+<select class="appearance-none h-10 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md focus:outline-none focus:bg-surface-container cursor-pointer transition-colors">
+<option>Бүх талбай (1-6)</option>
+<option>Зөвхөн 1-3 талбай</option>
+<option>Зөвхөн 4-6 талбай</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<div class="relative">
+<select class="appearance-none h-10 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md focus:outline-none focus:bg-surface-container cursor-pointer transition-colors">
+<option>Бүх ангилал</option>
+<option>Эрэгтэй ганцаарчилсан</option>
+<option>Эмэгтэй ганцаарчилсан</option>
+<option>Эрэгтэй хос</option>
+<option>Холимог хос</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+<div class="relative">
+<select class="appearance-none h-10 pl-3 pr-8 rounded-lg bg-surface-container-low text-on-surface font-label-md text-label-md focus:outline-none focus:bg-surface-container cursor-pointer transition-colors">
+<option>Бүх шүүгч</option>
+<option>Б. Ганболд (Олон улсын)</option>
+<option>Ц. Мөнхбат (Улсын шүүгч)</option>
+<option>Д. Зоригт (Улсын шүүгч)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Multi-Column Court Grid Matrix (Courts 1, 2, 3, 4) -->
+<div class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-4 gap-space-md">
+<!-- COURT 1: ТӨВ ТАЛБАЙ -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-sm gap-space-md">
+<!-- Court Column Header -->
+<div class="flex items-center justify-between p-space-sm bg-primary-container text-on-primary rounded-lg shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-2 py-1 rounded bg-secondary font-headline-sm text-headline-sm text-on-secondary">01</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-secondary leading-tight">ТАЛБАЙ 1</h2>
+<span class="font-label-caps text-label-caps text-on-primary-container">ТӨВ ЗААЛ - ОРДОН</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-container text-tertiary-fixed font-label-caps text-label-caps">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span>ШУУД</span>
+</div>
+</div>
+<!-- Court 1 Match Stack -->
+<div class="flex flex-col gap-space-sm">
+<!-- 09:30 - FINISHED MATCH -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest opacity-75 hover:opacity-100 transition-all shadow-sm">
+<div class="flex items-center justify-between pb-1 text-outline">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">09:30</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">ДУУССАН</span>
+<span class="font-label-caps text-label-caps">#M-01</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эрэгтэй ганцаарчилсан • 1-р тойрог</p>
+<div class="mt-2 space-y-1">
+<div class="flex justify-between items-center font-label-md text-label-md">
+<span class="text-primary font-bold">Д. Энхбаяр (4)</span>
+<span class="px-1.5 py-0.5 rounded bg-primary-container text-on-primary font-bold">4</span>
+</div>
+<div class="flex justify-between items-center font-label-md text-label-md">
+<span class="text-outline">О. Билгүүн (1)</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant">1</span>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between text-body-sm text-body-sm text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">sports</span>Шүүгч: Б. Ганболд</span>
+<span>42 мин</span>
+</div>
+</div>
+<!-- 11:00 - FINISHED MATCH -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest opacity-75 hover:opacity-100 transition-all shadow-sm">
+<div class="flex items-center justify-between pb-1 text-outline">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">11:00</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">ДУУССАН</span>
+<span class="font-label-caps text-label-caps">#M-05</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эрэгтэй 1/8 шигшээ</p>
+<div class="mt-2 space-y-1">
+<div class="flex justify-between items-center font-label-md text-label-md">
+<span class="text-primary font-bold">А. Тэмүүлэн (4)</span>
+<span class="px-1.5 py-0.5 rounded bg-primary-container text-on-primary font-bold">4</span>
+</div>
+<div class="flex justify-between items-center font-label-md text-label-md">
+<span class="text-outline">С. Мөнхбат (2)</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant">2</span>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between text-body-sm text-body-sm text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">sports</span>Шүүгч: Ц. Мөнхбат</span>
+<span>55 мин</span>
+</div>
+</div>
+<!-- 13:30 - LIVE MATCH -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-md relative overflow-hidden ring-2 ring-secondary/50">
+<div class="absolute top-0 right-0 left-0 h-1 bg-secondary"></div>
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">13:30</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-container text-tertiary-fixed font-label-caps text-label-caps flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-ping"></span>
+              ШУУД • 3-Р ГЕЙМ
+            </span>
+<span class="font-label-caps text-label-caps text-outline">#M-18</span>
+</div>
+<p class="font-label-caps text-label-caps text-secondary font-bold uppercase mt-1">Эрэгтэй 1/4 шигшээ</p>
+<div class="mt-3 p-space-sm bg-surface-container-low rounded-lg space-y-2">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+<span class="font-headline-sm text-body-lg text-primary font-bold">Б. Бат-Эрдэнэ</span>
+</div>
+<span class="font-title-scoreboard-mobile text-headline-sm text-primary font-bold">3</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-transparent"></span>
+<span class="font-headline-sm text-body-lg text-on-surface">Г. Зоригт</span>
+</div>
+<span class="font-title-scoreboard-mobile text-headline-sm text-on-surface-variant font-bold">2</span>
+</div>
+</div>
+<div class="mt-3 flex items-center justify-between text-body-sm text-body-sm">
+<span class="flex items-center gap-1 text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px] text-secondary">sports</span>
+              Шүүгч: Б. Ганболд
+            </span>
+<button class="px-2.5 py-1 rounded bg-secondary hover:bg-primary text-on-secondary font-label-caps text-label-caps transition-colors">
+              ОНОО ХЯНАХ
+            </button>
+</div>
+</div>
+<!-- 15:30 - UPCOMING MATCH -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow transition-all">
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-body-lg font-bold text-primary">15:30</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-caps text-label-caps">ХҮЛЭЭГДЭЖ БУЙ</span>
+<span class="font-label-caps text-label-caps text-outline">#M-22</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эрэгтэй Хагас шигшээ</p>
+<div class="mt-2 space-y-1">
+<div class="flex justify-between items-center font-label-md text-label-md text-on-surface font-semibold">
+<span>Т. Чингүүн</span>
+<span class="text-outline">vs</span>
+<span>П. Даваа</span>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between text-body-sm text-body-sm text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">sports</span>Шүүгч: Д. Зоригт</span>
+<span class="text-secondary font-semibold">7-оос 4 сэт</span>
+</div>
+</div>
+<!-- 17:30 - PLANNED FINAL MATCH -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow transition-all">
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">17:30</span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed-variant font-label-caps text-label-caps">ТӨЛӨВЛӨГДСӨН</span>
+<span class="font-label-caps text-label-caps text-outline">#M-28</span>
+</div>
+<p class="font-label-caps text-label-caps text-secondary uppercase mt-1 font-bold">ФИНАЛ ШИЙДВЭРЛЭХ ТОГЛОЛТ</p>
+<div class="mt-2 p-2 bg-surface-container-low rounded text-center text-body-sm text-body-sm text-outline italic">
+            M-22 болон M-23 ялагчид шалгарна
+          </div>
+</div>
+</div>
+</div>
+<!-- COURT 2: ОЛОН УЛСЫН ТАЛБАЙ -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-sm gap-space-md">
+<!-- Court Column Header -->
+<div class="flex items-center justify-between p-space-sm bg-primary-container text-on-primary rounded-lg shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-2 py-1 rounded bg-secondary font-headline-sm text-headline-sm text-on-secondary">02</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-secondary leading-tight">ТАЛБАЙ 2</h2>
+<span class="font-label-caps text-label-caps text-on-primary-container">ХАР ХОТХОН 2-Р ЗААЛ</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-container text-tertiary-fixed font-label-caps text-label-caps">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span>ШУУД</span>
+</div>
+</div>
+<!-- Court 2 Match Stack -->
+<div class="flex flex-col gap-space-sm">
+<!-- 10:00 - FINISHED MATCH -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest opacity-75 hover:opacity-100 transition-all shadow-sm">
+<div class="flex items-center justify-between pb-1 text-outline">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">10:00</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">ДУУССАН</span>
+<span class="font-label-caps text-label-caps">#M-02</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эрэгтэй хос • 1-р тойрог</p>
+<div class="mt-2 text-body-sm text-body-sm text-on-surface">
+            А. Болд / Г. Төрмөнх vs Л. Бат / Б. Сүхбат (4 : 1)
+          </div>
+</div>
+<!-- 12:00 - FINISHED MATCH -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest opacity-75 hover:opacity-100 transition-all shadow-sm">
+<div class="flex items-center justify-between pb-1 text-outline">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">12:00</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">ДУУССАН</span>
+<span class="font-label-caps text-label-caps">#M-06</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эмэгтэй 1/8 шигшээ</p>
+<div class="mt-2 text-body-sm text-body-sm text-on-surface">
+            Х. Хулан vs М. Намуун (4 : 3)
+          </div>
+</div>
+<!-- 14:00 - LIVE DOUBLES -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-md relative overflow-hidden ring-2 ring-secondary/50">
+<div class="absolute top-0 right-0 left-0 h-1 bg-secondary"></div>
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">14:00</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-container text-tertiary-fixed font-label-caps text-label-caps flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-ping"></span>
+              ШУУД • 2-Р ГЕЙМ
+            </span>
+<span class="font-label-caps text-label-caps text-outline">#M-19</span>
+</div>
+<p class="font-label-caps text-label-caps text-secondary font-bold uppercase mt-1">Эрэгтэй Хос 1/4 шигшээ</p>
+<div class="mt-3 p-space-sm bg-surface-container-low rounded-lg space-y-2">
+<div class="flex justify-between items-center text-body-md text-body-md font-semibold text-primary">
+<div class="truncate">С. Төгөлдөр / Б. Бат-Эрдэнэ</div>
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-primary">2</span>
+</div>
+<div class="flex justify-between items-center text-body-md text-body-md font-semibold text-outline">
+<div class="truncate">О. Билгүүн / П. Даваа</div>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant">1</span>
+</div>
+</div>
+<div class="mt-3 flex items-center justify-between text-body-sm text-body-sm">
+<span class="flex items-center gap-1 text-primary font-semibold">
+<span class="material-symbols-outlined text-[16px] text-secondary">sports</span>
+              Шүүгч: Ц. Мөнхбат
+            </span>
+<button class="px-2.5 py-1 rounded bg-secondary hover:bg-primary text-on-secondary font-label-caps text-label-caps transition-colors">
+              ШУУД ҮЗЭХ
+            </button>
+</div>
+</div>
+<!-- 16:30 - PREPARATION -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow transition-all">
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-body-lg font-bold text-primary">16:30</span>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-label-caps text-label-caps">БЭЛТГЭЖ БУЙ</span>
+<span class="font-label-caps text-label-caps text-outline">#M-23</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эмэгтэй 1/4 шигшээ</p>
+<div class="mt-2 space-y-1">
+<div class="flex justify-between items-center font-label-md text-label-md text-on-surface font-semibold">
+<span>Н. Саруул</span>
+<span class="text-outline">vs</span>
+<span>Б. Ану</span>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between text-body-sm text-body-sm text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">sports</span>Шүүгч: Д. Зоригт</span>
+<span class="text-secondary font-semibold">5-аас 3 сэт</span>
+</div>
+</div>
+</div>
+</div>
+<!-- COURT 3: СУРГУУЛИЙН ТАЛБАЙ (WITH DRAG-AND-DROP INTERACTIONS) -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-sm gap-space-md">
+<!-- Court Column Header -->
+<div class="flex items-center justify-between p-space-sm bg-primary-container text-on-primary rounded-lg shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-2 py-1 rounded bg-secondary font-headline-sm text-headline-sm text-on-secondary">03</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-secondary leading-tight">ТАЛБАЙ 3</h2>
+<span class="font-label-caps text-label-caps text-on-primary-container">БАГШИЙН ДЭЭД ЗААЛ</span>
+</div>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-caps text-label-caps">
+<span>ХУВААРЬТАЙ</span>
+</div>
+</div>
+<!-- Court 3 Match Stack with Drag Indicators -->
+<div class="flex flex-col gap-space-sm">
+<!-- 14:15 - Active match -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow transition-all">
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-body-lg font-bold text-secondary">14:15</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-container text-tertiary-fixed font-label-caps text-label-caps">ШУУД • 1-Р СЭТ</span>
+<span class="font-label-caps text-label-caps text-outline">#M-20</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эрэгтэй ганцаарчилсан</p>
+<div class="mt-2 text-body-md text-body-md font-semibold text-primary">
+            Э. Төгсжаргал vs Б. Наранбаатар (1 : 1)
+          </div>
+<div class="mt-2.5 pt-2 flex items-center justify-between text-body-sm text-body-sm text-outline">
+<span>Шүүгч: Б. Мягмар</span>
+<span class="text-tertiary font-bold">1-р талбайд шилжих хүсэлттэй</span>
+</div>
+</div>
+<!-- Draggable Next Match Node -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow cursor-grab active:cursor-grabbing transition-all group">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[18px] group-hover:text-primary transition-colors">drag_indicator</span>
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">15:45</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-caps text-label-caps">ТОГЛОЛТ СОЛИХ БОЛОМЖТОЙ</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Холимог хос • 1/4 шигшээ</p>
+<div class="mt-2 text-body-sm text-body-sm font-semibold text-primary">
+            Н. Баяр / Ч. Мишээл vs Т. Ган / А. Солонго
+          </div>
+<div class="mt-3 flex items-center justify-between gap-2">
+<button class="flex-1 py-1.5 px-2 rounded bg-surface-container hover:bg-surface-container-high text-primary font-label-caps text-label-caps flex items-center justify-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">swap_horiz</span>
+<span>Талбай солих</span>
+</button>
+<button class="py-1.5 px-2 rounded bg-surface-container hover:bg-surface-container-high text-primary font-label-caps text-label-caps flex items-center justify-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">edit_calendar</span>
+<span>Цаг</span>
+</button>
+</div>
+</div>
+<!-- Draggable Evening Match Node -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow cursor-grab active:cursor-grabbing transition-all group">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-outline text-[18px] group-hover:text-primary transition-colors">drag_indicator</span>
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">17:15</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline">#M-26</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эрэгтэй 1/4 шигшээ</p>
+<div class="mt-2 text-body-sm text-body-sm font-semibold text-primary">
+            Т. Чингүүн vs С. Батбаяр
+          </div>
+<div class="mt-3 flex items-center justify-between gap-2">
+<button class="flex-1 py-1.5 px-2 rounded bg-surface-container hover:bg-surface-container-high text-primary font-label-caps text-label-caps flex items-center justify-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">swap_horiz</span>
+<span>Талбай солих</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- COURT 4: ЧӨЛӨӨТЭЙ БА ДУЛААЦУУЛАЛТ -->
+<div class="flex flex-col bg-surface-container-low rounded-xl p-space-md shadow-sm gap-space-md">
+<!-- Court Column Header -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container-highest text-on-surface rounded-lg shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-2 py-1 rounded bg-surface-container text-on-surface-variant font-headline-sm text-headline-sm">04</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight">ТАЛБАЙ 4</h2>
+<span class="font-label-caps text-label-caps text-outline">ГАДНА ТАЛБАЙ - А</span>
+</div>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-outline font-label-caps text-label-caps">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span>ЧӨЛӨӨТЭЙ</span>
+</div>
+</div>
+<!-- Court 4 Status View -->
+<div class="flex flex-col gap-space-sm">
+<!-- Court Clean / Warm-up State Card -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col items-center text-center justify-center py-8 gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">cleaning_services</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-primary">Талбайн цэвэрлэгээ, дулаацуулалт</h3>
+<p class="font-body-sm text-body-sm text-outline max-w-xs">
+              Талбай одоогоор чөлөөтэй байгаа бөгөөд тамирчдын 15 минутын дулаацуулалт явагдаж байна.
+            </p>
+</div>
+<div class="p-2 px-3 rounded-lg bg-surface-container text-primary font-label-md text-label-md font-bold mt-2">
+            Дараагийн тоглолт: 15:00
+          </div>
+</div>
+<!-- 15:00 Match Scheduled -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow transition-all">
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-body-lg font-bold text-primary">15:00</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-caps text-label-caps">ТОВЛОГДСОН</span>
+<span class="font-label-caps text-label-caps text-outline">#M-21</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эмэгтэй ганцаарчилсан • 1/4 шигшээ</p>
+<div class="mt-2 space-y-1">
+<div class="flex justify-between items-center font-label-md text-label-md text-on-surface font-semibold">
+<span>Ц. Цэцэг</span>
+<span class="text-outline">vs</span>
+<span>Б. Уянга</span>
+</div>
+</div>
+<div class="mt-2.5 pt-2 flex items-center justify-between text-body-sm text-body-sm text-outline">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">sports</span>Шүүгч: Э. Энхжаргал</span>
+<span class="text-secondary font-semibold">5-аас 3 сэт</span>
+</div>
+</div>
+<!-- 16:45 Match Scheduled -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm hover:shadow transition-all">
+<div class="flex items-center justify-between pb-1">
+<span class="font-headline-sm text-body-lg font-bold text-on-surface">16:45</span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-caps text-label-caps">ТӨЛӨВЛӨГДСӨН</span>
+<span class="font-label-caps text-label-caps text-outline">#M-25</span>
+</div>
+<p class="font-label-caps text-label-caps text-outline uppercase mt-1">Эрэгтэй хос • 1/8 шигшээ</p>
+<div class="mt-2 text-body-sm text-body-sm text-on-surface">
+            М. Баатар / П. Од vs Г. Энхтөр / С. Баяр
+          </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Fast-Action Control Console & Court Settings -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md p-space-lg bg-surface-container-lowest rounded-xl shadow-sm">
+<!-- Match Format Controller -->
+<div class="lg:col-span-4 flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px] text-secondary">tune</span>
+<h3 class="font-headline-sm text-headline-sm">Тоглолтын Формат &amp; Дүрэм</h3>
+</div>
+<p class="font-body-sm text-body-sm text-outline">Сонгосон тоглолтын онооны шалгуур болон сэтийн тоог шуурхай солих.</p>
+<div class="flex items-center gap-2 mt-1">
+<button class="flex-1 py-2 px-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-semibold text-center transition-colors">
+          5-аас 3 (Шөвгийн 16)
+        </button>
+<button class="flex-1 py-2 px-3 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md font-semibold text-center transition-colors">
+          7-оос 4 (Хагас/Финал)
+        </button>
+<button class="py-2 px-3 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface-variant font-label-md text-label-md font-semibold transition-colors">
+          9-өөс 5
+        </button>
+</div>
+<div class="flex items-center justify-between p-space-sm bg-surface-container-low rounded-lg mt-2">
+<span class="font-label-md text-label-md text-on-surface">Цагийн завсарлага (Tie-break):</span>
+<span class="font-headline-sm text-body-lg text-primary font-bold">7 оноо (2 зөрүү)</span>
+</div>
+</div>
+<!-- Referee Quick Assignment -->
+<div class="lg:col-span-5 flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px] text-secondary">assignment_ind</span>
+<h3 class="font-headline-sm text-headline-sm">Шүүгч Солих &amp; Баталгаажуулах</h3>
+</div>
+<p class="font-body-sm text-body-sm text-outline">Талбай болон тоглолтод шүүгчийг дахин хуваарилж мэдэгдэл илгээх.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mt-1">
+<div class="flex items-center justify-between p-2.5 bg-surface-container-low rounded-lg">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs">БГ</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface leading-tight font-semibold">Б. Ганболд</p>
+<p class="font-label-caps text-label-caps text-tertiary">ТАЛБАЙ 1 • ШУУД</p>
+</div>
+</div>
+<button class="text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">swap_calls</span>
+</button>
+</div>
+<div class="flex items-center justify-between p-2.5 bg-surface-container-low rounded-lg">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs">ЦМ</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface leading-tight font-semibold">Ц. Мөнхбат</p>
+<p class="font-label-caps text-label-caps text-tertiary">ТАЛБАЙ 2 • ШУУД</p>
+</div>
+</div>
+<button class="text-secondary hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">swap_calls</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<button class="py-1.5 px-3 rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-label-md text-label-md flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">notifications_active</span>
+<span>Шүүгчдэд SMS / Апп зар илгээх</span>
+</button>
+</div>
+</div>
+<!-- Match Extension / Delay Control -->
+<div class="lg:col-span-3 flex flex-col gap-space-sm justify-between">
+<div>
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px] text-secondary">update</span>
+<h3 class="font-headline-sm text-headline-sm">Тоглолтын Цаг Сунгах</h3>
+</div>
+<p class="font-body-sm text-body-sm text-outline mt-1">Цаг агаар болон урт тоглолтоос хамаарсан хойшлуулалт.</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex-1 py-2 px-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md text-center transition-colors">
+          +15 мин
+        </button>
+<button class="flex-1 py-2 px-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-primary font-label-md text-label-md text-center transition-colors">
+          +30 мин
+        </button>
+<button class="flex-1 py-2 px-2.5 rounded-lg bg-error-container text-on-error-container font-label-md text-label-md text-center transition-colors">
+          Хойшлуулах
+        </button>
+</div>
+<button class="w-full py-2 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[16px]">save</span>
+<span>Бүх өөрчлөлтийг нийтлэх</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interaction for conflict check simulation
+  document.getElementById('conflictBtn')?.addEventListener('click', function() {
+    const originalText = this.innerHTML;
+    this.innerHTML = '<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Шалгаж байна...</span>';
+    setTimeout(() => {
+      this.innerHTML = '<span class="material-symbols-outlined text-[18px] text-tertiary">check_circle</span><span>Зөрчилгүй (OK)</span>';
+      setTimeout(() => {
+        this.innerHTML = originalText;
+      }, 2500);
+    }, 700);
+  });
+</script></main></div></body></html>

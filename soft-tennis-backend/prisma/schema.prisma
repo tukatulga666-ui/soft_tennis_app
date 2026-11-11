@@ -1,0 +1,204 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Хэрэглэгчийн хүйс
+enum Gender {
+  MALE
+  FEMALE
+}
+
+// Хэрэглэгчийн хандах эрх (RBAC)
+enum Role {
+  ADMIN
+  REFEREE
+  USER
+}
+
+enum TournamentType {
+  MENS_SINGLES
+  WOMENS_SINGLES
+  MENS_DOUBLES
+  WOMENS_DOUBLES
+  MIXED_DOUBLES
+  MENS_TEAM
+  WOMENS_TEAM
+  MIXED_TEAM
+}
+
+// Хэрэглэгчийн хүснэгт (Ганцхан хувь)
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String
+  gender    Gender
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+
+  teamMemberships          TeamMember[]
+  offlineConflictsCreated  OfflineScoreConflict[] @relation("OfflineConflictScorer")
+  offlineDecisions         OfflineScoreAudit[]    @relation("OfflineDecisionAdmin")
+  offlineSyncReceipts      OfflineSyncReceipt[]
+  scorerLeases             ScorerLease[]
+  takeoverAuditsAsAdmin    ScorerTakeoverAudit[]  @relation("TakeoverAdmin")
+  takeoverAuditsAsPrevious ScorerTakeoverAudit[]  @relation("TakeoverPreviousScorer")
+  takeoverAuditsAsNew      ScorerTakeoverAudit[]  @relation("TakeoverNewScorer")
+}
+
+// Тэмцээний бүртгэл
+model Tournament {
+  id        String         @id @default(uuid())
+  title     String
+  type      TournamentType
+  maxGames  Int            @default(7)
+  startDate DateTime?
+  endDate   DateTime?
+  status    String         @default("UPCOMING")
+  teams     Team[]
+  matches   Match[]
+  createdAt DateTime       @default(now())
+}
+
+// Тэмцээнд оролцож буй Баг / Хос
+model Team {
+  id           String       @id @default(uuid())
+  name         String?
+  groupName    String?
+  tournamentId String
+  tournament   Tournament   @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+  members      TeamMember[]
+
+  matchesAsTeam1 Match[] @relation("Team1")
+  matchesAsTeam2 Match[] @relation("Team2")
+
+  createdAt DateTime @default(now())
+}
+
+// Баг болон Хосын гишүүд
+model TeamMember {
+  id     String @id @default(uuid())
+  teamId String
+  team   Team   @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+// Тоглолтын бүртгэл
+model Match {
+  id           String     @id @default(uuid())
+  tournamentId String
+  tournament   Tournament @relation(fields: [tournamentId], references: [id], onDelete: Cascade)
+
+  team1Id String?
+  team1   Team?   @relation("Team1", fields: [team1Id], references: [id])
+
+  team2Id String?
+  team2   Team?   @relation("Team2", fields: [team2Id], references: [id])
+
+  gamesWonTeam1 Int @default(0)
+  gamesWonTeam2 Int @default(0)
+
+  scoreHistory Json?
+
+  status      String    @default("PENDING")
+  version     Int       @default(0)
+  stage       String    @default("GROUP")
+  winnerId    String?
+  courtNumber Int?
+  startTime   DateTime?
+
+  createdAt DateTime @default(now())
+
+  offlineConflicts OfflineScoreConflict[]
+  offlineAudits    OfflineScoreAudit[]
+  scorerLease      ScorerLease?
+  takeoverAudits   ScorerTakeoverAudit[]
+}
+
+model OfflineScoreConflict {
+  id                    String    @id @default(uuid())
+  matchId               String
+  scorerId              String
+  deviceId              String
+  baseVersion           Int
+  originalOfflineResult Json
+  originalServerResult  Json
+  createdAt             DateTime  @default(now())
+  resolvedAt            DateTime?
+  adminId               String?
+  selectedResult        Json?
+  explanation           String?
+
+  match  Match              @relation(fields: [matchId], references: [id], onDelete: Restrict)
+  scorer User               @relation("OfflineConflictScorer", fields: [scorerId], references: [id], onDelete: Restrict)
+  audit  OfflineScoreAudit?
+
+  @@index([matchId, createdAt])
+}
+
+model OfflineSyncReceipt {
+  id        String   @id @default(uuid())
+  matchId   String
+  userId    String
+  requestId String
+  response  Json
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  @@unique([userId, requestId])
+  @@index([matchId, createdAt])
+}
+
+model OfflineScoreAudit {
+  id                               String   @id @default(uuid())
+  matchId                          String
+  conflictId                       String   @unique
+  originalOfflineResult            Json
+  originalServerResult             Json
+  adminSelectedAuthoritativeResult Json
+  adminId                          String
+  decisionDateTime                 DateTime @default(now())
+  mandatoryExplanation             String
+
+  match    Match                @relation(fields: [matchId], references: [id], onDelete: Restrict)
+  admin    User                 @relation("OfflineDecisionAdmin", fields: [adminId], references: [id], onDelete: Restrict)
+  conflict OfflineScoreConflict @relation(fields: [conflictId], references: [id], onDelete: Restrict)
+
+  @@index([matchId, decisionDateTime])
+}
+
+model ScorerLease {
+  matchId   String   @id
+  userId    String
+  deviceId  String?
+  claimedAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  match Match @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Restrict)
+}
+
+model ScorerTakeoverAudit {
+  id               String   @id @default(uuid())
+  matchId          String
+  previousScorerId String?
+  previousDeviceId String?
+  newScorerId      String
+  adminId          String
+  occurredAt       DateTime @default(now())
+  explanation      String
+
+  match          Match @relation(fields: [matchId], references: [id], onDelete: Restrict)
+  previousScorer User? @relation("TakeoverPreviousScorer", fields: [previousScorerId], references: [id], onDelete: Restrict)
+  newScorer      User  @relation("TakeoverNewScorer", fields: [newScorerId], references: [id], onDelete: Restrict)
+  admin          User  @relation("TakeoverAdmin", fields: [adminId], references: [id], onDelete: Restrict)
+
+  @@index([matchId, occurredAt])
+}

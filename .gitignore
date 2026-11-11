@@ -1,0 +1,29 @@
+# Secrets and signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+key.properties
+GoogleService-Info.plist
+config/*.secret.json
+
+# Generated artifacts
+**/node_modules/
+**/dist/
+**/build/
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/coverage/
+**/*.tsbuildinfo
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json

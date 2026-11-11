@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="mn"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f7fafe;font-family:'Plus Jakarta Sans',sans-serif;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "tertiary-container": "#004531", "on-error": "#ffffff", "on-surface-variant": "#434750", "on-primary-fixed": "#001b3e", "on-secondary-fixed": "#001a42", "on-tertiary-container": "#00bd8c", "on-secondary-fixed-variant": "#004395", "surface": "#f7fafe", "tertiary-fixed-dim": "#44dfab", "surface-bright": "#f7fafe", "primary-fixed": "#d7e3ff", "surface-tint": "#3c5e97", "on-error-container": "#93000a", "secondary-fixed": "#d8e2ff", "error-container": "#ffdad6", "on-surface": "#181c1f", "secondary-fixed-dim": "#aec6ff", "on-primary-fixed-variant": "#21467e", "surface-container": "#ebeef2", "primary": "#002552", "tertiary": "#002d1f", "on-tertiary": "#ffffff", "surface-container-low": "#f1f4f8", "on-secondary-container": "#fefcff", "inverse-primary": "#aac7ff", "on-secondary": "#ffffff", "on-tertiary-fixed-variant": "#00513a", "secondary": "#0058be", "on-background": "#181c1f", "background": "#f7fafe", "outline": "#747781", "primary-fixed-dim": "#aac7ff", "on-tertiary-fixed": "#002116", "surface-container-high": "#e5e8ec", "inverse-surface": "#2d3134", "tertiary-fixed": "#67fcc6", "surface-variant": "#e0e3e7", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "error": "#ba1a1a", "outline-variant": "#c3c6d1", "surface-dim": "#d7dade", "inverse-on-surface": "#eef1f5", "on-primary-container": "#85a7e5", "surface-container-highest": "#e0e3e7", "secondary-container": "#1970e8", "primary-container": "#123b72" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "margin": "2rem", "space-xs": "0.25rem", "space-lg": "1.5rem" }, fontFamily: { "body-sm": ["Plus Jakarta Sans"], "display-hero-mobile": ["Space Grotesk"], "headline-lg": ["Space Grotesk"], "label-md": ["Plus Jakarta Sans"], "display-hero": ["Space Grotesk"], "body-md": ["Plus Jakarta Sans"], "headline-md": ["Space Grotesk"], "headline-sm": ["Space Grotesk"], "label-caps": ["Space Grotesk"], "body-lg": ["Plus Jakarta Sans"], "title-scoreboard": ["Space Grotesk"], "label-score-point": ["Space Grotesk"], "title-scoreboard-mobile": ["Space Grotesk"], "headline-lg-mobile": ["Space Grotesk"] }, fontSize: { "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "500" }], "title-scoreboard": ["48px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-score-point": ["20px", { "lineHeight": "24px", "fontWeight": "700" }], "title-scoreboard-mobile": ["32px", { "lineHeight": "36px", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-4 flex items-center justify-between"><div class="flex items-center gap-2"><div class="flex items-center justify-center w-8 h-8 rounded-lg bg-primary-container text-white"><span class="material-symbols-outlined text-[20px]">sports_tennis</span></div><div><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider block">MN SOFT TENNIS REF</span><h1 class="font-headline-sm text-headline-sm text-primary leading-tight truncate">Шууд Оноо Бүртгэх</h1></div></div><div class="flex items-center gap-2"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-3 py-2 space-y-3">
+<!-- Live Match Telemetry Bar -->
+<div class="w-full bg-primary-container text-on-primary rounded-xl p-3 shadow-md flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="bg-secondary px-2 py-0.5 rounded text-white font-label-caps text-label-caps">#M-24</span>
+<span class="bg-surface-container-highest/20 px-2 py-0.5 rounded text-white font-label-caps text-label-caps">ТАЛБАЙ 3</span>
+<div class="flex items-center gap-1.5 ml-1">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-fixed"></span>
+</span>
+<span class="font-label-caps text-label-caps text-tertiary-fixed tracking-wide">ШУУД 18:42</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-primary-fixed block uppercase">7-оос 4 хожил</span>
+<span class="font-body-sm text-body-sm text-surface-variant font-medium">Сэт 1 • 4-р гейм</span>
+</div>
+</div>
+<!-- Overall Match Standing Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-2.5">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Геймийн харьцаа (Нийт)</span>
+<span class="font-label-caps text-label-caps text-secondary font-bold">Best of 7 Games</span>
+</div>
+<!-- Game Score Tally Bar -->
+<div class="flex items-center justify-between bg-surface-container-low rounded-lg p-2.5">
+<div class="flex items-center gap-2 flex-1 min-w-0">
+<div class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim"></div>
+<span class="font-headline-sm text-headline-sm text-primary truncate">Баг А</span>
+</div>
+<div class="flex items-center gap-3 px-3">
+<span class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-primary font-bold" id="gamesA">2</span>
+<span class="font-body-md text-body-md text-outline font-bold">:</span>
+<span class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-on-surface-variant font-bold" id="gamesB">1</span>
+</div>
+<div class="flex items-center justify-end gap-2 flex-1 min-w-0 text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Баг Б</span>
+<div class="w-2.5 h-2.5 rounded-full bg-surface-container-highest"></div>
+</div>
+</div>
+<!-- Active Game Point Banner -->
+<div class="w-full bg-tertiary-container text-on-tertiary rounded-lg py-1.5 px-3 flex items-center justify-between shadow-sm" id="gamePointAlert">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">stars</span>
+<span class="font-label-caps text-label-caps text-tertiary-fixed tracking-wider uppercase">Шийдвэрлэх оноо</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-white tracking-wide">ГЕЙМ ПОЙНТ (Баг А)</span>
+</div>
+</div>
+<!-- Courtside Umpire Action Arena (Massive Touch Targets) -->
+<div class="grid grid-cols-1 gap-3">
+<!-- TEAM A SCORING PANEL (Serving) -->
+<div class="w-full bg-surface-container-lowest rounded-2xl p-4 shadow-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-2 bg-tertiary-fixed-dim"></div>
+<!-- Player Identity & Serving Pill -->
+<div class="flex items-start justify-between pl-1">
+<div class="min-w-0 pr-2">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<span class="font-label-caps text-label-caps text-tertiary-container bg-tertiary-fixed/40 px-1.5 py-0.5 rounded font-bold uppercase">Серв давуулагч</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary truncate leading-tight">С. Төгөлдөр / Б. Бат-Эрдэнэ</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Баг А (Хангарьд клуб)</span>
+</div>
+<!-- Big Digits Display -->
+<div class="flex flex-col items-center justify-center bg-primary-container text-white w-20 h-20 rounded-xl shadow-inner">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-wider">Оноо</span>
+<span class="font-display-hero-mobile text-display-hero-mobile text-white leading-none font-bold" id="scoreA">3</span>
+</div>
+</div>
+<!-- Massive Tap Button: Team A Point (+1) -->
+<button class="w-full mt-3 h-20 bg-primary hover:bg-primary-container text-on-primary rounded-xl flex items-center justify-center gap-3 shadow-md active:scale-[0.98] transition-transform" id="btnPointA">
+<span class="material-symbols-outlined text-[32px] text-tertiary-fixed">add_circle</span>
+<div class="text-left">
+<span class="font-label-caps text-label-caps text-primary-fixed uppercase block tracking-wider">+1 ОНОО НЭМЭХ</span>
+<span class="font-headline-sm text-headline-sm text-white font-bold leading-none">БАГ А (ТӨГӨЛДӨР)</span>
+</div>
+</button>
+<!-- Quick Umpire Action Row A -->
+<div class="grid grid-cols-3 gap-2 mt-2.5">
+<button class="h-11 bg-surface-container hover:bg-surface-container-high text-primary rounded-lg font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:bg-surface-dim" onclick="recordQuickEvent('A', 'ace')">
+<span class="material-symbols-outlined text-[18px] text-secondary">bolt</span>
+<span>Эйс (+1)</span>
+</button>
+<button class="h-11 bg-surface-container hover:bg-surface-container-high text-primary rounded-lg font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:bg-surface-dim" onclick="recordQuickEvent('A', 'winner')">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container">military_tech</span>
+<span>Виннер</span>
+</button>
+<button class="h-11 bg-error-container hover:bg-error-container/80 text-on-error-container rounded-lg font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:opacity-90" onclick="recordQuickEvent('A', 'fault')">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+<span>1-р алдаа</span>
+</button>
+</div>
+</div>
+<!-- MATCH MID-CONTROL & RAPID SAFETY TOOLBAR -->
+<div class="flex items-center justify-between gap-2 px-1">
+<button class="flex-1 h-12 bg-surface-container-highest text-primary font-label-md text-label-md rounded-xl flex items-center justify-center gap-1.5 shadow-sm active:bg-surface-dim transition-colors" id="btnUndo">
+<span class="material-symbols-outlined text-[20px] text-secondary">undo</span>
+<span>Буцаах (Undo)</span>
+</button>
+<button class="flex-1 h-12 bg-surface-container-highest text-primary font-label-md text-label-md rounded-xl flex items-center justify-center gap-1.5 shadow-sm active:bg-surface-dim transition-colors" id="btnSwapServer">
+<span class="material-symbols-outlined text-[20px] text-secondary">swap_horiz</span>
+<span>Серв солих</span>
+</button>
+<button class="w-12 h-12 bg-surface-container-highest text-on-surface-variant rounded-xl flex items-center justify-center shadow-sm active:bg-surface-dim" onclick="toggleCourtRulesModal()">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+</button>
+</div>
+<!-- TEAM B SCORING PANEL (Receiver) -->
+<div class="w-full bg-surface-container-lowest rounded-2xl p-4 shadow-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-2 bg-secondary"></div>
+<!-- Player Identity & Receiving Pill -->
+<div class="flex items-start justify-between pl-1">
+<div class="min-w-0 pr-2">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+<span class="font-label-caps text-label-caps text-on-surface-variant bg-surface-container-high px-1.5 py-0.5 rounded font-bold uppercase">Хүлээн авагч</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary truncate leading-tight">О. Билгүүн / П. Даваа</h2>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Баг Б (Алдар спорт хороо)</span>
+</div>
+<!-- Big Digits Display -->
+<div class="flex flex-col items-center justify-center bg-secondary-container text-white w-20 h-20 rounded-xl shadow-inner">
+<span class="font-label-caps text-label-caps text-secondary-fixed uppercase tracking-wider">Оноо</span>
+<span class="font-display-hero-mobile text-display-hero-mobile text-white leading-none font-bold" id="scoreB">2</span>
+</div>
+</div>
+<!-- Massive Tap Button: Team B Point (+1) -->
+<button class="w-full mt-3 h-20 bg-secondary hover:bg-secondary-container text-on-secondary rounded-xl flex items-center justify-center gap-3 shadow-md active:scale-[0.98] transition-transform" id="btnPointB">
+<span class="material-symbols-outlined text-[32px] text-white">add_circle</span>
+<div class="text-left">
+<span class="font-label-caps text-label-caps text-secondary-fixed uppercase block tracking-wider">+1 ОНОО НЭМЭХ</span>
+<span class="font-headline-sm text-headline-sm text-white font-bold leading-none">БАГ Б (БИЛГҮҮН)</span>
+</div>
+</button>
+<!-- Quick Umpire Action Row B -->
+<div class="grid grid-cols-3 gap-2 mt-2.5">
+<button class="h-11 bg-surface-container hover:bg-surface-container-high text-primary rounded-lg font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:bg-surface-dim" onclick="recordQuickEvent('B', 'ace')">
+<span class="material-symbols-outlined text-[18px] text-secondary">bolt</span>
+<span>Эйс (+1)</span>
+</button>
+<button class="h-11 bg-surface-container hover:bg-surface-container-high text-primary rounded-lg font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:bg-surface-dim" onclick="recordQuickEvent('B', 'winner')">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container">military_tech</span>
+<span>Виннер</span>
+</button>
+<button class="h-11 bg-error-container hover:bg-error-container/80 text-on-error-container rounded-lg font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:opacity-90" onclick="recordQuickEvent('B', 'fault')">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+<span>1-р алдаа</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Soft Tennis Court Context Card -->
+<div class="w-full bg-surface-container-low rounded-xl p-3 shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">sports_tennis</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant block uppercase">Зөөлөн бөмбөгний стандарт</span>
+<span class="font-body-sm text-body-sm font-semibold text-primary">4 оноо авч гейм хожно (2 онооны зөрүү)</span>
+</div>
+</div>
+<div class="bg-surface-container px-2 py-1 rounded text-right">
+<span class="font-label-caps text-label-caps text-secondary block font-bold">Deuce Дүрэм</span>
+<span class="font-body-sm text-body-sm text-on-surface">3-3 үед Advantage</span>
+</div>
+</div>
+<!-- Umpire Interruption & Match Finalization Panel -->
+<div class="grid grid-cols-2 gap-2 pt-1 pb-2">
+<button class="h-12 bg-surface-container-high text-primary rounded-xl font-label-md text-label-md font-semibold flex items-center justify-center gap-1.5 shadow-sm active:bg-surface-dim" onclick="startMedicalTimeout()">
+<span class="material-symbols-outlined text-[20px] text-error">timer</span>
+<span>Завсарлага (2 мин)</span>
+</button>
+<button class="h-12 bg-tertiary-container text-white rounded-xl font-label-md text-label-md font-semibold flex items-center justify-center gap-1.5 shadow-md active:opacity-90" onclick="promptFinishMatch()">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">verified</span>
+<span>Тоглолт дуусгах</span>
+</button>
+</div>
+<!-- Rules / Deuce Explainer Drawer (Hidden Toggle) -->
+<div class="hidden fixed inset-x-3 bottom-20 z-50 bg-inverse-surface text-inverse-on-surface p-4 rounded-2xl shadow-2xl space-y-3" id="rulesModal">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed">info</span>
+<h3 class="font-headline-sm text-headline-sm text-white">Шүүгчийн санамж &amp; Дүрэм</h3>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-highest/20 text-white flex items-center justify-center" onclick="toggleCourtRulesModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="font-body-sm text-body-sm space-y-1.5 text-surface-container-highest">
+<p>• <strong>Оноо олголт:</strong> 0 = Zero, 1 = One, 2 = Two, 3 = Three, 4 = Game.</p>
+<p>• <strong>Дьюс (3-3):</strong> Хоёр онооны зөрүү гарч гейм дуусна. 2 серв тутам давуулагч сэлгэнэ.</p>
+<p>• <strong>Тайбрейк (Final Set):</strong> 7 онооны тайбрейк систем хэрэгжинэ.</p>
+</div>
+<button class="w-full h-10 bg-secondary text-white rounded-lg font-label-md text-label-md" onclick="toggleCourtRulesModal()">Ойлголоо, хаах</button>
+</div>
+<!-- Undo Toast Notice -->
+<div class="fixed top-20 inset-x-6 z-50 bg-inverse-surface text-inverse-on-surface py-2.5 px-4 rounded-xl shadow-xl flex items-center justify-between transition-opacity duration-200 opacity-0 pointer-events-none" id="undoToast">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">history</span>
+<span class="font-body-sm text-body-sm" id="toastMessage">Сүүлийн оноо буцаагдлаа</span>
+</div>
+<span class="font-label-caps text-label-caps text-surface-dim uppercase">Амжилттай</span>
+</div>
+</div>
+<script>
+  (function () {
+    let scoreA = 3;
+    let scoreB = 2;
+    let gamesA = 2;
+    let gamesB = 1;
+    let serverIsTeamA = true;
+    const historyStack = [];
+
+    const scoreADisplay = document.getElementById('scoreA');
+    const scoreBDisplay = document.getElementById('scoreB');
+    const gamesADisplay = document.getElementById('gamesA');
+    const gamesBDisplay = document.getElementById('gamesB');
+    const gamePointAlert = document.getElementById('gamePointAlert');
+    const undoToast = document.getElementById('undoToast');
+    const toastMessage = document.getElementById('toastMessage');
+
+    function updateScoreboardUI() {
+      scoreADisplay.innerText = scoreA;
+      scoreBDisplay.innerText = scoreB;
+      gamesADisplay.innerText = gamesA;
+      gamesBDisplay.innerText = gamesB;
+
+      // Update Game Point highlight logic
+      if (scoreA >= 3 && scoreA > scoreB) {
+        gamePointAlert.classList.remove('hidden');
+        gamePointAlert.querySelector('span.font-label-md').innerText = 'ГЕЙМ ПОЙНТ (Баг А)';
+      } else if (scoreB >= 3 && scoreB > scoreA) {
+        gamePointAlert.classList.remove('hidden');
+        gamePointAlert.querySelector('span.font-label-md').innerText = 'ГЕЙМ ПОЙНТ (Баг Б)';
+      } else if (scoreA === 3 && scoreB === 3) {
+        gamePointAlert.classList.remove('hidden');
+        gamePointAlert.querySelector('span.font-label-md').innerText = 'ДЬЮС (Тэнцүү 3-3)';
+      } else {
+        gamePointAlert.classList.add('hidden');
+      }
+    }
+
+    function pushHistory(description) {
+      historyStack.push({
+        scoreA,
+        scoreB,
+        gamesA,
+        gamesB,
+        serverIsTeamA,
+        description
+      });
+    }
+
+    function showToast(msg) {
+      toastMessage.innerText = msg;
+      undoToast.classList.remove('opacity-0', 'pointer-events-none');
+      undoToast.classList.add('opacity-100');
+      setTimeout(() => {
+        undoToast.classList.add('opacity-0', 'pointer-events-none');
+        undoToast.classList.remove('opacity-100');
+      }, 1600);
+    }
+
+    // Add points with Soft Tennis deuce checking
+    function addPoint(team) {
+      pushHistory(team === 'A' ? 'Баг А +1' : 'Баг Б +1');
+      if (team === 'A') {
+        scoreA++;
+      } else {
+        scoreB++;
+      }
+
+      // Check game win condition (min 4 points and lead by 2)
+      if (scoreA >= 4 && scoreA - scoreB >= 2) {
+        gamesA++;
+        scoreA = 0;
+        scoreB = 0;
+        showToast('Гейм дууслаа: Баг А хожлоо!');
+      } else if (scoreB >= 4 && scoreB - scoreA >= 2) {
+        gamesB++;
+        scoreA = 0;
+        scoreB = 0;
+        showToast('Гейм дууслаа: Баг Б хожлоо!');
+      }
+
+      updateScoreboardUI();
+    }
+
+    document.getElementById('btnPointA').addEventListener('click', () => addPoint('A'));
+    document.getElementById('btnPointB').addEventListener('click', () => addPoint('B'));
+
+    document.getElementById('btnUndo').addEventListener('click', () => {
+      if (historyStack.length === 0) {
+        showToast('Буцаах түүх олдсонгүй');
+        return;
+      }
+      const prev = historyStack.pop();
+      scoreA = prev.scoreA;
+      scoreB = prev.scoreB;
+      gamesA = prev.gamesA;
+      gamesB = prev.gamesB;
+      serverIsTeamA = prev.serverIsTeamA;
+      updateScoreboardUI();
+      showToast('Сүүлийн үйлдэл цуцлагдлаа');
+    });
+
+    document.getElementById('btnSwapServer').addEventListener('click', () => {
+      serverIsTeamA = !serverIsTeamA;
+      showToast(serverIsTeamA ? 'Серв: Баг А давуулна' : 'Серв: Баг Б давуулна');
+    });
+
+    window.recordQuickEvent = function(team, type) {
+      if (type === 'ace' || type === 'winner') {
+        addPoint(team);
+        showToast((team === 'A' ? 'Баг А: ' : 'Баг Б: ') + (type === 'ace' ? 'Эйс оноо!' : 'Виннер цохилт!'));
+      } else if (type === 'fault') {
+        showToast((team === 'A' ? 'Баг А: ' : 'Баг Б: ') + '1-р алдаа бүртгэгдлээ');
+      }
+    };
+
+    window.toggleCourtRulesModal = function() {
+      const modal = document.getElementById('rulesModal');
+      modal.classList.toggle('hidden');
+    };
+
+    window.startMedicalTimeout = function() {
+      showToast('Шүүгчийн 2 минутын завсарлага эхэллээ');
+    };
+
+    window.promptFinishMatch = function() {
+      const confirmFinish = confirm('Тоглолтыг албан ёсоор дуусгаж протокол баталгаажуулах уу?');
+      if (confirmFinish) {
+        showToast('Тоглолтын протокол хадгалагдлаа');
+      }
+    };
+
+    // Initial run
+    updateScoreboardUI();
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(18,59,114,0.06)]" data-active-classes="text-secondary font-bold"><div class="flex justify-around items-center h-16 px-2"><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-on-surface-variant transition-colors" data-path="shüügchiin-nüür" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-caps text-label-caps mt-0.5">Нүүр</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-on-surface-variant transition-colors" data-path="bolomzhtoi-togloltuud" href="#"><span class="material-symbols-outlined text-[22px]">sports_tennis</span><span class="font-label-caps text-label-caps mt-0.5">Тоглолтууд</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-on-surface-variant transition-colors" data-path="shuud-onoo-bürtgekh" href="#"><span class="material-symbols-outlined text-[22px]">scoreboard</span><span class="font-label-caps text-label-caps mt-0.5">Оноо</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-on-surface-variant transition-colors" data-path="togloltyn-tüükh" href="#"><span class="material-symbols-outlined text-[22px]">history</span><span class="font-label-caps text-label-caps mt-0.5">Түүх</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-11 text-on-surface-variant transition-colors" data-path="shüügchiin-profil" href="#"><span class="material-symbols-outlined text-[22px]">badge</span><span class="font-label-caps text-label-caps mt-0.5">Профайл</span></a></div></nav></body></html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="mn"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f7fafe;font-family:'Plus Jakarta Sans',sans-serif;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "tertiary-container": "#004531", "on-error": "#ffffff", "on-surface-variant": "#434750", "on-primary-fixed": "#001b3e", "on-secondary-fixed": "#001a42", "on-tertiary-container": "#00bd8c", "on-secondary-fixed-variant": "#004395", "surface": "#f7fafe", "tertiary-fixed-dim": "#44dfab", "surface-bright": "#f7fafe", "primary-fixed": "#d7e3ff", "surface-tint": "#3c5e97", "on-error-container": "#93000a", "secondary-fixed": "#d8e2ff", "error-container": "#ffdad6", "on-surface": "#181c1f", "secondary-fixed-dim": "#aec6ff", "on-primary-fixed-variant": "#21467e", "surface-container": "#ebeef2", "primary": "#002552", "tertiary": "#002d1f", "on-tertiary": "#ffffff", "surface-container-low": "#f1f4f8", "on-secondary-container": "#fefcff", "inverse-primary": "#aac7ff", "on-secondary": "#ffffff", "on-tertiary-fixed-variant": "#00513a", "secondary": "#0058be", "on-background": "#181c1f", "background": "#f7fafe", "outline": "#747781", "primary-fixed-dim": "#aac7ff", "on-tertiary-fixed": "#002116", "surface-container-high": "#e5e8ec", "inverse-surface": "#2d3134", "tertiary-fixed": "#67fcc6", "surface-variant": "#e0e3e7", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "error": "#ba1a1a", "outline-variant": "#c3c6d1", "surface-dim": "#d7dade", "inverse-on-surface": "#eef1f5", "on-primary-container": "#85a7e5", "surface-container-highest": "#e0e3e7", "secondary-container": "#1970e8", "primary-container": "#123b72" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "margin": "2rem", "space-xs": "0.25rem", "space-lg": "1.5rem" }, fontFamily: { "body-sm": ["Plus Jakarta Sans"], "display-hero-mobile": ["Space Grotesk"], "headline-lg": ["Space Grotesk"], "label-md": ["Plus Jakarta Sans"], "display-hero": ["Space Grotesk"], "body-md": ["Plus Jakarta Sans"], "headline-md": ["Space Grotesk"], "headline-sm": ["Space Grotesk"], "label-caps": ["Space Grotesk"], "body-lg": ["Plus Jakarta Sans"], "title-scoreboard": ["Space Grotesk"], "label-score-point": ["Space Grotesk"], "title-scoreboard-mobile": ["Space Grotesk"], "headline-lg-mobile": ["Space Grotesk"] }, fontSize: { "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-caps": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "500" }], "title-scoreboard": ["48px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-score-point": ["20px", { "lineHeight": "24px", "fontWeight": "700" }], "title-scoreboard-mobile": ["32px", { "lineHeight": "36px", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-4 flex items-center justify-between"><div class="flex items-center gap-1"><button aria-label="Back" class="w-11 h-11 flex items-center justify-center text-primary hover:bg-surface-container rounded-full transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-primary truncate max-w-[200px]">Тоглолт Авах</h1></div><div class="flex items-center gap-2"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-8 px-4 gap-4">
+<!-- Top Status Banner: Anti-Duplicate Live Telemetry -->
+<div class="w-full bg-tertiary-container text-on-tertiary-container rounded-xl p-3 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2.5">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary-fixed"></span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-tertiary-fixed">Сүлжээ: Идэвхтэй • Real-time Sync</span>
+<span class="font-body-sm text-body-sm font-semibold text-white">Төв серверт шууд холбогдсон • Зөрчилгүй</span>
+</div>
+</div>
+<div class="bg-tertiary px-2.5 py-1 rounded-full flex items-center gap-1 text-tertiary-fixed text-[11px] font-bold">
+<span class="material-symbols-outlined text-[14px]">lock_open</span>
+<span>Сул байна</span>
+</div>
+</div>
+<!-- Primary Match Overview Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3 relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="bg-primary text-on-primary font-label-caps text-label-caps px-2 py-0.5 rounded font-bold">#M-24</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-medium">УАШТ 2025 • 1/4 Шигшээ</span>
+</div>
+<div class="flex items-center gap-1.5 bg-secondary-fixed text-on-secondary-fixed-variant px-2.5 py-0.5 rounded-full font-label-caps text-label-caps font-bold">
+<span class="material-symbols-outlined text-[13px]">sports_tennis</span>
+<span>7-оос 4 хожил</span>
+</div>
+</div>
+<!-- Court & Schedule Pill -->
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">stadium</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">ТАЛБАЙ 3</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Төв заал • Зүүн хэсэг</p>
+</div>
+</div>
+<div class="text-right">
+<div class="font-title-scoreboard-mobile text-title-scoreboard-mobile text-secondary font-bold">16:00</div>
+<div class="flex items-center justify-end gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[13px] text-secondary">timer</span>
+<span>18 мин дутуу</span>
+</div>
+</div>
+</div>
+<!-- Category Tag -->
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Төрөл:</span>
+<span class="bg-surface-container text-primary font-label-md text-label-md px-2.5 py-0.5 rounded-full">Эрэгтэй хос (Men's Doubles)</span>
+</div>
+<!-- Match Visual Banner with Teams -->
+<div class="relative rounded-xl overflow-hidden mt-1">
+<div class="w-full h-24 bg-cover bg-center" data-alt="Dynamic close-up shot of two indoor soft tennis rackets crossed over a pristine modern court with high ceiling stadium floodlights in deep navy and blue athletic atmosphere" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAk3FftSH17UiHS8EsFOC0-fjcOVaDSiX1z6yqQC285bf1s0YsJlVkbbBB3WmcAks9-0PASLWMjkECaL7hD6TU1YiTNBTeS0YXMkDxKOdeDngBiXZH7rwNnuf53m0DcJIEwWeN7Jf69lM2Yy5CWvKtqsBBZ5aG2SQpjD-2QbLYNBFP7TClGu_-JGv3RGWaOJc4lKKlzpfcFl8WU4FhPQ9MvKqmJLIC83n_EjiFsQYCK')"></div>
+<div class="absolute inset-0 bg-primary/80 flex items-center justify-around px-4 text-white">
+<div class="flex flex-col items-center text-center max-w-[42%]">
+<span class="font-label-caps text-label-caps text-tertiary-fixed uppercase">Баг А (1-р давуулагч)</span>
+<span class="font-body-md text-body-md font-bold truncate w-full">С. Төгөлдөр / Б. Бат-Эрдэнэ</span>
+<span class="font-body-sm text-body-sm text-surface-container-high truncate w-full">Хасу Мега &amp; Алдар</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-secondary-fixed font-bold italic">VS</div>
+<div class="flex flex-col items-center text-center max-w-[42%]">
+<span class="font-label-caps text-label-caps text-secondary-fixed uppercase">Баг Б</span>
+<span class="font-body-md text-body-md font-bold truncate w-full">О. Билгүүн / П. Даваа</span>
+<span class="font-body-sm text-body-sm text-surface-container-high truncate w-full">Хангарьд &amp; Хүч</span>
+</div>
+</div>
+</div>
+<!-- Team Rosters Detail Strip -->
+<div class="grid grid-cols-2 gap-2 pt-1">
+<div class="bg-surface-container-low p-2.5 rounded-lg flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-[18px]">group</span>
+</div>
+<div class="min-w-0">
+<div class="font-label-md text-label-md text-primary font-bold truncate">Баг А</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">С.Төгөлдөр (Чансаа #3)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Б.Бат-Эрдэнэ (Чансаа #5)</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-[18px]">group</span>
+</div>
+<div class="min-w-0">
+<div class="font-label-md text-label-md text-primary font-bold truncate">Баг Б</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">О.Билгүүн (Чансаа #2)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">П.Даваа (Чансаа #9)</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Referee Verification & Lock Mechanism Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<span class="font-headline-sm text-headline-sm text-primary">Шүүгчийн эрх шалгах</span>
+</div>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-caps text-label-caps px-2 py-0.5 rounded-full font-bold">Баталгаажсан</span>
+</div>
+<!-- Assigned Referee Info -->
+<div class="flex items-center gap-3 bg-surface-container-low p-3 rounded-xl">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm shrink-0" data-alt="Official portrait of an experienced Mongolian sports referee wearing official blue navy umpire soft tennis uniform with national insignia against studio neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVtwvoN2JM4XZUoaQboFoF8ddPKBPgpLRbqFAZ0xwAmZ0GgG2ffr0e8mqPptPdozF4Ee6T15rdYFh0aVnVuwC6JFNoOHHrfG2hX6hcbevxstAPqRNJlHCb-zud3H1BxeYtHIqeU6QRQDVluk0GS2k5tuI073v3pTOwesZx9isdFL27TMfbAWpPBalrWi7YWVOAp45oquEs-aro6RVkVMt6Nn9FCR7m1rb966U0b5HC"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-body-md text-body-md font-bold text-on-surface truncate">Б. Ганболд</span>
+<span class="bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps px-1.5 py-0.2 rounded font-semibold">#REF-MN-014</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Монголын Софт Теннисний Холбоо • Улсын зэрэгтэй шүүгч</span>
+</div>
+</div>
+<!-- Anti-Duplicate Protocol Notice -->
+<div class="bg-primary-container/10 p-3.5 rounded-xl flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0 mt-0.5">security_update_good</span>
+<div class="flex flex-col gap-1">
+<span class="font-label-md text-label-md font-bold text-primary">Давхар хуваарилалтаас хамгаалах түгжээ</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Та энэхүү тоглолтыг авснаар системд шууд <strong class="text-primary font-bold">ТҮГЖИГДЭЖ</strong>, серверийн баазад 0.2 секундэд хадгалагдан бусад бүх шүүгчийн дэлгэц дээр "Эзэнтэй" болж хаагдана.
+        </p>
+</div>
+</div>
+<!-- Initial Action Trigger -->
+<button class="w-full bg-secondary hover:bg-primary text-on-secondary font-headline-sm text-headline-sm py-3.5 px-4 rounded-xl shadow-md flex items-center justify-center gap-2 transition-colors" id="openConfirmModalBtn">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span>Тоглолт авах эрх нээх</span>
+</button>
+</div>
+<!-- Interactive Modal / Workflow Sheet (Interactive confirmation) -->
+<div class="fixed inset-0 z-50 bg-on-surface/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4 transition-opacity duration-200" id="claimModal">
+<div class="w-full sm:max-w-md bg-surface-container-lowest rounded-t-2xl sm:rounded-2xl shadow-xl flex flex-col overflow-hidden max-h-[795px]">
+<!-- Modal Header -->
+<div class="bg-primary text-on-primary p-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold">Тоглолт авах баталгаажуулалт</h3>
+<p class="font-label-caps text-label-caps text-primary-fixed uppercase tracking-wider">Шүүгчийн дижитал түгжээ</p>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-white/10 text-white flex items-center justify-center" id="closeModalCrossBtn">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-4 flex flex-col gap-4 overflow-y-auto">
+<!-- Match & Court Compact Callout -->
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="bg-primary text-white font-title-scoreboard-mobile text-[16px] px-2.5 py-1 rounded-lg font-bold">Т-3</div>
+<div>
+<div class="font-body-md text-body-md font-bold text-primary">#M-24 • Талбай 3 (16:00)</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Хасу Мега/Алдар vs Хангарьд/Хүч</div>
+</div>
+</div>
+<span class="bg-tertiary-container text-tertiary-fixed font-label-caps text-label-caps px-2 py-0.5 rounded font-bold">7-оос 4</span>
+</div>
+<!-- Warning & Duty Notice -->
+<div class="bg-surface-container-high/60 rounded-xl p-3.5 flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[24px] shrink-0 mt-0.5">assignment_late</span>
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md font-bold text-primary">Шүүгчийн үүрэг хариуцлага</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Та энэ тоглолтын шүүгчийн хариуцлагыг бүрэн хүлээж, цаг тухайд нь онооны цахим протоколыг Төв холбооны системд хөтөлнө.
+            </p>
+</div>
+</div>
+<!-- Checkbox: Court Ready Checklist -->
+<label class="flex items-start gap-3 p-3 rounded-xl bg-surface-container-low cursor-pointer transition-colors select-none" id="checklistToggle">
+<div class="relative flex items-center justify-center mt-0.5">
+<input checked="" class="peer sr-only" id="courtCheck" type="checkbox"/>
+<div class="w-6 h-6 rounded-lg bg-surface-container-highest peer-checked:bg-secondary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-white text-[16px] peer-checked:opacity-100 opacity-0 transition-opacity">check</span>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-bold text-primary">Талбайн техникийн үзлэг</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+              Талбайн бэлэн байдал болон бөмбөг, торны өндрийг стандартын дагуу бүрэн шалгасан.
+            </span>
+</div>
+</label>
+<!-- Lock Protocol Info Graphic -->
+<div class="flex items-center gap-2 p-2.5 rounded-lg bg-tertiary-container/10">
+<span class="material-symbols-outlined text-on-tertiary-container text-[18px]">verified</span>
+<span class="font-body-sm text-body-sm text-tertiary-container font-medium">Шүүгч Б. Ганболдын (#REF-MN-014) нэр дээр бүртгэгдэнэ.</span>
+</div>
+<!-- State Notification Feedback Container -->
+<div class="hidden bg-tertiary text-on-tertiary p-3 rounded-xl flex items-center gap-2 animate-pulse" id="statusToast">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">cloud_sync</span>
+<span class="font-body-sm text-body-sm font-semibold">Серверт амжилттай түгжиж байна...</span>
+</div>
+</div>
+<!-- Modal Actions -->
+<div class="p-4 bg-surface-container-lowest flex flex-col gap-2.5">
+<button class="w-full bg-primary hover:bg-secondary text-on-primary font-headline-sm text-headline-sm py-4 px-4 rounded-xl shadow-lg flex items-center justify-center gap-2.5 transition-all active:scale-[0.99]" id="confirmLockBtn">
+<span class="material-symbols-outlined text-[22px] text-tertiary-fixed">lock</span>
+<span>ТИЙМ, ТОГЛОЛТЫГ АВАХ (ТҮГЖИХ)</span>
+</button>
+<button class="w-full bg-surface-container hover:bg-surface-container-high text-primary font-body-lg text-body-lg font-bold py-3 px-4 rounded-xl transition-colors text-center" id="cancelModalBtn">
+          Буцах / Цуцлах
+        </button>
+</div>
+</div>
+</div>
+<!-- Live Referee Log History -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-2 mt-1">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase font-bold">Өнөөдрийн шүүсэн тоглолтууд</span>
+<span class="font-body-sm text-body-sm text-secondary font-bold">Нийт: 2 тоглолт</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="bg-surface-container-highest text-primary font-label-caps text-label-caps px-2 py-0.5 rounded font-bold">#M-12</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold truncate max-w-[170px]">Эрэгтэй ганцаарчилсан</span>
+</div>
+<div class="flex items-center gap-1.5 text-tertiary-container font-label-caps text-label-caps font-bold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Дууссан (4-1)</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="bg-surface-container-highest text-primary font-label-caps text-label-caps px-2 py-0.5 rounded font-bold">#M-18</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold truncate max-w-[170px]">Эмэгтэй хос</span>
+</div>
+<div class="flex items-center gap-1.5 text-tertiary-container font-label-caps text-label-caps font-bold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Дууссан (4-2)</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const modal = document.getElementById('claimModal');
+    const openBtn = document.getElementById('openConfirmModalBtn');
+    const closeBtn = document.getElementById('cancelModalBtn');
+    const closeCross = document.getElementById('closeModalCrossBtn');
+    const confirmBtn = document.getElementById('confirmLockBtn');
+    const courtCheckbox = document.getElementById('courtCheck');
+    const statusToast = document.getElementById('statusToast');
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    openBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    closeCross.addEventListener('click', closeModal);
+
+    // Close on backdrop tap outside sheet
+    modal.addEventListener('click', function(e) {
+      if (e.target === modal) {
+        closeModal();
+      }
+    });
+
+    // Confirmation & Instant Lock Feedback
+    confirmBtn.addEventListener('click', function() {
+      if (!courtCheckbox.checked) {
+        alert('Талбайн техникийн үзлэгийг шалгаж баталгаажуулна уу.');
+        return;
+      }
+
+      confirmBtn.disabled = true;
+      confirmBtn.innerHTML = '<span class="material-symbols-outlined text-[22px] animate-spin">progress_activity</span><span>ТҮГЖИЖ БАЙНА...</span>';
+      statusToast.classList.remove('hidden');
+
+      setTimeout(function() {
+        statusToast.classList.remove('animate-pulse');
+        statusToast.innerHTML = '<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">verified</span><span class="font-body-sm text-body-sm font-semibold">Амжилттай түгжигдлээ! Онооны самбар луу шилжиж байна...</span>';
+        
+        setTimeout(function() {
+          closeModal();
+          openBtn.classList.remove('bg-secondary');
+          openBtn.classList.add('bg-tertiary');
+          openBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]">sports_score</span><span>Шүүгчийн самбар нээх (Түгжигдсэн)</span>';
+        }, 900);
+      }, 800);
+    });
+  })();
+</script></main></body></html>
