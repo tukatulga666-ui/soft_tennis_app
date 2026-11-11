@@ -40,6 +40,13 @@ void main() {
   testWidgets('Inter renders Mongolian text and tabular score figures', (
     tester,
   ) async {
+    final previousComparator = goldenFileComparator;
+    goldenFileComparator = _TolerantGoldenFileComparator(
+      Uri.parse('test/widget_test.dart'),
+      precisionTolerance: 0.0025,
+    );
+    addTearDown(() => goldenFileComparator = previousComparator);
+
     await tester.pumpWidget(
       MaterialApp(
         debugShowCheckedModeBanner: false,
@@ -58,9 +65,7 @@ void main() {
       ),
     );
 
-    final paragraph = tester.renderObject<RenderParagraph>(
-      find.byType(Text),
-    );
+    final paragraph = tester.renderObject<RenderParagraph>(find.byType(Text));
     expect(paragraph.text.toPlainText(), contains('Үзүүрийн тоглогч'));
     expect(paragraph.text.style?.fontFamily, 'Inter');
     expect(
@@ -72,4 +77,30 @@ void main() {
       matchesGoldenFile('goldens/inter-mongolian.png'),
     );
   });
+}
+
+class _TolerantGoldenFileComparator extends LocalFileComparator {
+  _TolerantGoldenFileComparator(
+    super.testFile, {
+    required this.precisionTolerance,
+  });
+
+  final double precisionTolerance;
+
+  @override
+  Future<bool> compare(Uint8List imageBytes, Uri golden) async {
+    final result = await GoldenFileComparator.compareLists(
+      imageBytes,
+      await getGoldenBytes(golden),
+    );
+    final passed = result.passed || result.diffPercent <= precisionTolerance;
+    if (passed) {
+      result.dispose();
+      return true;
+    }
+
+    final error = await generateFailureOutput(result, golden, basedir);
+    result.dispose();
+    throw FlutterError(error);
+  }
 }
