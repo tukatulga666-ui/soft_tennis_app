@@ -56,28 +56,34 @@ jobs:
         working-directory: soft_tennis_app
       - run: flutter analyze
         working-directory: soft_tennis_app
-      - run: flutter test
+      - run: |
+          bash "$GITHUB_WORKSPACE/.github/scripts/flutter-retry.sh" \
+            flutter test
         working-directory: soft_tennis_app
       - run: flutter build web --dart-define-from-file=config/development.json
         working-directory: soft_tennis_app
       - name: Build Android and verify INTERNET permission
         working-directory: soft_tennis_app
         run: |
-          flutter build apk --debug --dart-define-from-file=config/android-emulator.json
+          bash "$GITHUB_WORKSPACE/.github/scripts/flutter-retry.sh" \
+            flutter build apk --debug --dart-define-from-file=config/android-emulator.json
           AAPT="$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -n 1)"
           "$AAPT" dump permissions build/app/outputs/flutter-apk/app-debug.apk | grep -q "android.permission.INTERNET"
       - run: flutter pub get
         working-directory: soft-tennis-admin
       - run: flutter analyze
         working-directory: soft-tennis-admin
-      - run: flutter test
+      - run: |
+          bash "$GITHUB_WORKSPACE/.github/scripts/flutter-retry.sh" \
+            flutter test
         working-directory: soft-tennis-admin
       - run: flutter build web --dart-define-from-file=config/development.json
         working-directory: soft-tennis-admin
       - name: Build admin Android app and verify INTERNET permission
         working-directory: soft-tennis-admin
         run: |
-          flutter build apk --debug --dart-define-from-file=config/android-emulator.json
+          bash "$GITHUB_WORKSPACE/.github/scripts/flutter-retry.sh" \
+            flutter build apk --debug --dart-define-from-file=config/android-emulator.json
           AAPT="$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -n 1)"
           "$AAPT" dump permissions build/app/outputs/flutter-apk/app-debug.apk | grep -q "android.permission.INTERNET"
 
@@ -92,9 +98,15 @@ jobs:
           cache: true
       - run: flutter pub get
         working-directory: soft_tennis_app
-      - run: flutter build ios --no-codesign --dart-define-from-file=config/development.json
+      - run: |
+          bash "$GITHUB_WORKSPACE/.github/scripts/flutter-retry.sh" \
+            flutter build ios --no-codesign \
+            --dart-define-from-file=config/development.json
         working-directory: soft_tennis_app
       - run: flutter pub get
         working-directory: soft-tennis-admin
-      - run: flutter build ios --no-codesign --dart-define-from-file=config/development.json
+      - run: |
+          bash "$GITHUB_WORKSPACE/.github/scripts/flutter-retry.sh" \
+            flutter build ios --no-codesign \
+            --dart-define-from-file=config/development.json
         working-directory: soft-tennis-admin
