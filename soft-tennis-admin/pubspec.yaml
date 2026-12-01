@@ -1,0 +1,49 @@
+﻿name: soft_tennis_admin
+description: "Standalone Flutter admin client for Soft Tennis Mongolia."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.4.0                    # HTTP Ñ…Ò¯ÑÑÐ»Ñ‚ ÑÐ²ÑƒÑƒÐ»Ð°Ñ… ÑÐ°Ð½
+  flutter_secure_storage: ^9.0.0   # Token Ð±Ð¾Ð»Ð¾Ð½ Ð½ÑƒÑƒÑ† Ð¼ÑÐ´ÑÑÐ»ÑÐ» Ñ…Ð°Ð´Ð³Ð°Ð»Ð°Ñ… ÑÐ°Ð½
+  provider: ^6.1.1               # State management (Ð¢Ó©ÑÐ»Ð¸Ð¹Ð½ Ð±Ò¯Ñ‚Ñ†ÑÐ´ Ð±Ð°Ð¹Ð³Ð°Ð° Ñ‚ÑƒÐ» Ð½ÑÐ¼ÑÑ… ÑˆÐ°Ð°Ñ€Ð´Ð»Ð°Ð³Ð°Ñ‚Ð°Ð¹)
+  intl: ^0.19.0                  # ÐžÐ³Ð½Ð¾Ð¾, Ñ†Ð°Ð³ Ñ„Ð¾Ñ€Ð¼Ð°Ñ‚Ð»Ð°Ñ…Ð°Ð´ (Ð¢ÑÐ¼Ñ†ÑÑÐ½Ð¸Ð¹ Ñ…ÑƒÐ²Ð°Ð°Ñ€ÑŒÑ‚ Ñ…ÑÑ€ÑÐ³ Ð±Ð¾Ð»Ð½Ð¾)
+  connectivity_plus: ^7.3.2
+  path_provider: ^2.1.6
+  sqlite3: ^3.9.1
+  uuid: ^4.6.0
+  go_router: ^17.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/soft_tennis_mongolia_logo.png
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+
+hooks:
+  user_defines:
+    sqlite3:
+      source: sqlcipher
+
